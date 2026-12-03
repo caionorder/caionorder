@@ -1,54 +1,26 @@
-<img src="assets/hero.svg" width="100%" alt="Caio Norder. Ad tech e agentes de IA, feitos em Foz do Iguaçu. Ilustração: as Cataratas do Iguaçu desenhadas com linhas de luz que caem em movimento.">
+<img src="assets/hero.svg" width="100%" alt="Caio Norder, co-founder and CTO at Join Ads. Programmatic media and software engineering. Writing software since 2007, co-founded Join Ads in 2019.">
 
-Sou co-founder e CTO da [Join Ads](https://joinads.me), uma ad network que cuida da monetização de grandes publishers, e criador da [NORDER](https://app.norder.dev), um SaaS de automação de Meta Ads. Programo há mais de 15 anos e moro em Foz do Iguaçu, a cidade das Cataratas aí de cima.
+I'm the co-founder and CTO of [Join Ads](https://joinads.me), a Google-certified ad network that has been monetizing publishers since 2019. I have been building for the web since 2007: first Linux servers and PHP, then product engineering in JavaScript, and since Join Ads the whole programmatic stack, from Google Ad Manager and AdX to header bidding, price floors and the data pipelines behind revenue reporting.
 
-Hoje divido meu tempo entre arquitetura, produto e um time de agentes de IA que planeja, escreve, testa e revisa código comigo. Merge e deploy continuam sendo decisão de gente.
+Today I lead the engineering of CORE, the Join Ads revenue platform for publishers, and I run a team of AI agents that plans, writes, tests and reviews code with me. Merges and deploys stay a human decision.
 
-### O que estou construindo
+<img src="assets/track-record.svg" width="100%" alt="Track record, 2007 to 2026. 2007: sysadmin and webmaster. 2012: open source. 2016: product engineering. 2019: co-founded Join Ads as CTO. 2026: CORE and AI agents.">
 
-**Join Ads.** A plataforma dos publishers da rede: monetização programática com Google Ad Manager, AdX, AdSense e Prebid.js, pipelines de receita e métricas, qualidade de tráfego e ferramentas WordPress.
+<img src="assets/expertise.svg" width="100%" alt="Programmatic media: Google Ad Manager, AdX, AdSense, Prebid.js, header bidding, price floors, yield optimization, traffic quality, revenue pipelines, Meta Marketing API. Software engineering: Python, FastAPI, Celery, TypeScript, React, PHP, Laravel, WordPress, MongoDB, ClickHouse, MySQL, Redis, Kubernetes, Docker, Cloudflare, AI agents, MCP.">
 
-**NORDER.** Automação de campanhas de Meta Ads e dashboards financeiros, em Python, FastAPI, MongoDB, Celery e Kubernetes.
-
-**Engenharia com agentes.** Agentes com papéis definidos, do plano à revisão, cada mudança passando por teste e por um revisor independente antes de chegar a mim.
-
-**WordPress + MCP.** Plugins que transformam a manutenção de um site em ferramentas que um agente consegue usar, com a Abilities API e o MCP Adapter.
-
-<img align="right" width="34%" src="assets/stack.svg" alt="Bloco de rocha em seis camadas, de cima para baixo: IA, Ad tech, Frontend, Backend, Dados e Cloud.">
-
-### Stack, da superfície à rocha
-
-**IA**<br>Claude Code, Codex, MCP, agentes multimodelo, LLMs locais com MLX
-
-**Ad tech**<br>Google Ad Manager, AdX, AdSense, Prebid.js, Meta Marketing API
-
-**Frontend**<br>TypeScript, React, WordPress
-
-**Backend**<br>Python, FastAPI, Celery, PHP, Laravel, Node.js
-
-**Dados**<br>MongoDB, ClickHouse, MySQL, Redis
-
-**Cloud**<br>Kubernetes, Docker, DigitalOcean, AWS, Cloudflare, NGINX
-
-<br clear="right">
-
-### Um ano de trabalho, em relevo
-
-<img src="https://raw.githubusercontent.com/caionorder/caionorder/output/skyline.svg" width="100%" alt="Relevo 3D das contribuições no GitHub nos últimos 12 meses: cada coluna é um dia, e a coluna laranja é o dia recorde.">
-
-Cada coluna é um dia, e a laranja é o recorde. O desenho se refaz sozinho toda manhã.
+<img src="https://raw.githubusercontent.com/caionorder/caionorder/output/skyline.svg" width="100%" alt="3D chart of GitHub contributions over the last 12 months. Each column is one day and the gold column is the best day.">
 
 ### Open source
 
-| Projeto | O que é |
-|---------|---------|
-| [mongoflow](https://github.com/caionorder/mongoflow) | ODM de MongoDB para Python com query builder fluente, suporte async e cache opcional em Redis. No PyPI: `pip install mongoflow` |
-| [queue](https://github.com/caionorder/queue) | Microserviço de filas com Celery, Redis e MySQL: prioridades, retry com backoff, dead letter queue e API em FastAPI |
-| [kraken](https://github.com/caionorder/kraken) | Otimizador de imagens por linha de comando, com JPEG progressivo, PNG e WebP |
-| [jcoin-contract](https://github.com/caionorder/jcoin-contract) | Contrato do JOINADS COIN (JCOIN), token BEP-20 na BNB Smart Chain |
+| Project | What it is |
+|---------|------------|
+| [mongoflow](https://github.com/caionorder/mongoflow) | MongoDB ODM for Python with a fluent query builder, async support and optional Redis caching. On PyPI: `pip install mongoflow` |
+| [queue](https://github.com/caionorder/queue) | Queue microservice on Celery, Redis and MySQL: priorities, retries with backoff, a dead letter queue and a FastAPI interface |
+| [kraken](https://github.com/caionorder/kraken) | Command-line image optimizer with progressive JPEG, PNG and WebP output |
+| [jcoin-contract](https://github.com/caionorder/jcoin-contract) | The JOINADS COIN (JCOIN) contract, a BEP-20 token on BNB Smart Chain |
 
-### Contato
+### Get in touch
 
-Me escreve em [caio@joinads.me](mailto:caio@joinads.me) ou me acha no [LinkedIn](https://www.linkedin.com/in/caionorder/) e no [Instagram](https://instagram.com/caio.norder).
+<a href="mailto:caio@joinads.me"><img src="assets/btn-email.svg" height="44" alt="Email me"></a>&nbsp;&nbsp;<a href="https://www.linkedin.com/in/caionorder/"><img src="assets/btn-linkedin.svg" height="44" alt="LinkedIn"></a>&nbsp;&nbsp;<a href="https://joinads.me"><img src="assets/btn-joinads.svg" height="44" alt="joinads.me"></a>
 
-<sub>Nada aqui vem de widget de terceiros. As Cataratas são uma cena 3D projetada em SVG por <a href="scripts/build_assets.py">build_assets.py</a>, e o relevo sai de <a href="scripts/skyline.py">skyline.py</a>, que roda todo dia no GitHub Actions. A tipografia é a Instrument Serif, sob licença OFL.</sub>
+<sub>No third-party widgets here. Every panel is an SVG drawn by the Python scripts in <a href="scripts">scripts/</a>, and the activity chart redraws itself every morning on GitHub Actions. Type is Inter and JetBrains Mono, both under the SIL Open Font License.</sub>
