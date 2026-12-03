@@ -1,97 +1,54 @@
-<h1 align="center">Caio Norder</h1>
+<img src="assets/hero.svg" width="100%" alt="Caio Norder. Ad tech e agentes de IA, feitos em Foz do Iguaçu. Ilustração: as Cataratas do Iguaçu desenhadas com linhas de luz que caem em movimento.">
 
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&duration=3000&pause=1000&color=00F7FF&center=true&vCenter=true&width=640&lines=Co-founder+%26+CTO+na+Join+Ads+Network;Ad+Tech%2C+Meta+Ads+e+Agentes+de+IA+em+produ%C3%A7%C3%A3o;Lideran%C3%A7a+tecnol%C3%B3gica+com+vis%C3%A3o+de+produto" alt="Typing SVG" />
-</p>
+Sou co-founder e CTO da [Join Ads](https://joinads.me), uma ad network que cuida da monetização de grandes publishers, e criador da [NORDER](https://app.norder.dev), um SaaS de automação de Meta Ads. Programo há mais de 15 anos e moro em Foz do Iguaçu, a cidade das Cataratas aí de cima.
 
-<p align="center">
-  <a href="mailto:caio@joinads.me">
-    <img src="https://img.shields.io/badge/email-caio@joinads.me-red?style=flat-square&logo=gmail&logoColor=white" />
-  </a>
-  <a href="https://joinads.me">
-    <img src="https://img.shields.io/badge/Site-JoinAds.me-0052cc?style=flat-square&logo=googleads&logoColor=white" />
-  </a>
-  <a href="https://www.linkedin.com/in/caionorder/">
-    <img src="https://img.shields.io/badge/LinkedIn-caionorder-0077b5?style=flat-square&logo=linkedin&logoColor=white" />
-  </a>
-  <a href="https://instagram.com/caio.norder">
-    <img src="https://img.shields.io/badge/@caio.norder-Instagram-E4405F?style=flat-square&logo=instagram&logoColor=white" />
-  </a>
-</p>
+Hoje divido meu tempo entre arquitetura, produto e um time de agentes de IA que planeja, escreve, testa e revisa código comigo. Merge e deploy continuam sendo decisão de gente.
 
----
+### O que estou construindo
 
-## 👨‍💼 Sobre mim
+**Join Ads.** A plataforma dos publishers da rede: monetização programática com Google Ad Manager, AdX, AdSense e Prebid.js, pipelines de receita e métricas, qualidade de tráfego e ferramentas WordPress.
 
-Sou **Caio Norder**, Co-founder & CTO da [Join Ads Network](https://joinads.me), uma ad network especializada em tecnologia de monetização para grandes publishers, e criador da [NORDER](https://app.norder.dev), plataforma SaaS de automação de Meta Ads.
+**NORDER.** Automação de campanhas de Meta Ads e dashboards financeiros, em Python, FastAPI, MongoDB, Celery e Kubernetes.
 
-Programo há mais de 15 anos. Hoje divido o tempo entre arquitetura, produto e a operação de times de agentes de IA que escrevem, testam e revisam software comigo, a partir de Foz do Iguaçu, no Paraná.
+**Engenharia com agentes.** Agentes com papéis definidos, do plano à revisão, cada mudança passando por teste e por um revisor independente antes de chegar a mim.
 
-Trabalho para transformar problemas complexos em produtos simples e eficientes, com foco em **performance, automação e visão de longo prazo**.
+**WordPress + MCP.** Plugins que transformam a manutenção de um site em ferramentas que um agente consegue usar, com a Abilities API e o MCP Adapter.
 
----
+<img align="right" width="34%" src="assets/stack.svg" alt="Bloco de rocha em seis camadas, de cima para baixo: IA, Ad tech, Frontend, Backend, Dados e Cloud.">
 
-## 🚀 No que estou trabalhando
+### Stack, da superfície à rocha
 
-- **Join Ads:** plataforma para publishers com monetização programática (Google Ad Manager, AdX, AdSense, Prebid.js), pipelines de receita e métricas, qualidade de tráfego e ferramentas WordPress para a rede.
-- **NORDER:** SaaS de Meta Ads com automação de campanhas e dashboards financeiros, em Python/FastAPI, MongoDB, Celery e Kubernetes.
-- **Engenharia com agentes de IA:** orquestração multiagente com papéis definidos (planejamento, execução, teste e revisão), em que merge e deploy passam sempre por aprovação humana. Uso Claude Code, Codex, MCP e modelos locais em Apple Silicon.
-- **WordPress + MCP:** plugins que expõem a manutenção de sites como ferramentas para agentes, com a Abilities API e o MCP Adapter.
+**IA**<br>Claude Code, Codex, MCP, agentes multimodelo, LLMs locais com MLX
 
----
+**Ad tech**<br>Google Ad Manager, AdX, AdSense, Prebid.js, Meta Marketing API
 
-## 🧩 Open source
+**Frontend**<br>TypeScript, React, WordPress
+
+**Backend**<br>Python, FastAPI, Celery, PHP, Laravel, Node.js
+
+**Dados**<br>MongoDB, ClickHouse, MySQL, Redis
+
+**Cloud**<br>Kubernetes, Docker, DigitalOcean, AWS, Cloudflare, NGINX
+
+<br clear="right">
+
+### Um ano de trabalho, em relevo
+
+<img src="https://raw.githubusercontent.com/caionorder/caionorder/output/skyline.svg" width="100%" alt="Relevo 3D das contribuições no GitHub nos últimos 12 meses: cada coluna é um dia, e a coluna laranja é o dia recorde.">
+
+Cada coluna é um dia, e a laranja é o recorde. O desenho se refaz sozinho toda manhã.
+
+### Open source
 
 | Projeto | O que é |
 |---------|---------|
-| [mongoflow](https://github.com/caionorder/mongoflow) | ODM de MongoDB para Python com query builder fluente, suporte async e cache opcional em Redis. Disponível no PyPI: `pip install mongoflow` |
+| [mongoflow](https://github.com/caionorder/mongoflow) | ODM de MongoDB para Python com query builder fluente, suporte async e cache opcional em Redis. No PyPI: `pip install mongoflow` |
 | [queue](https://github.com/caionorder/queue) | Microserviço de filas com Celery, Redis e MySQL: prioridades, retry com backoff, dead letter queue e API em FastAPI |
-| [kraken](https://github.com/caionorder/kraken) | Otimizador de imagens local por linha de comando, com JPEG progressivo, PNG e WebP |
+| [kraken](https://github.com/caionorder/kraken) | Otimizador de imagens por linha de comando, com JPEG progressivo, PNG e WebP |
 | [jcoin-contract](https://github.com/caionorder/jcoin-contract) | Contrato do JOINADS COIN (JCOIN), token BEP-20 na BNB Smart Chain |
 
----
+### Contato
 
-## ⚙️ Stack Principal
+Me escreve em [caio@joinads.me](mailto:caio@joinads.me) ou me acha no [LinkedIn](https://www.linkedin.com/in/caionorder/) e no [Instagram](https://instagram.com/caio.norder).
 
-```yaml
-Linguagens:      Python, TypeScript, PHP, JavaScript
-Backend:         FastAPI, Celery, Laravel, Node.js
-Frontend:        React, WordPress (temas e plugins)
-Dados:           MongoDB, ClickHouse, MySQL, Redis
-Ad Tech:         Google Ad Manager, AdX, AdSense, Prebid.js, Meta Marketing API
-Cloud & DevOps:  Kubernetes, Docker, DigitalOcean, AWS, Cloudflare, NGINX
-AI:              Claude Code, Codex, MCP, agentes multimodelo, LLMs locais (MLX)
-```
-
----
-
-## 🎯 Foco atual
-
-Levar a Join Ads a ser referência internacional em tecnologia para monetização programática, com foco em performance, insights baseados em IA e soluções de alto impacto.
-
-Em paralelo, organizo engenharia, marketing e análise financeira em times de agentes autônomos, cada um com papel e responsabilidade definidos.
-
-Também busco contribuir com a comunidade por meio de projetos open source e iniciativas sociais ligadas à inclusão digital.
-
----
-
-## 📊 GitHub Stats
-
-<p align="center">
-  <img width="48%" src="https://github-readme-streak-stats.herokuapp.com/?user=caionorder&theme=github-dark&hide_border=true" />
-</p>
-
----
-
-## 📬 Contato
-
-- 🔗 [joinads.me](https://joinads.me)  
-- 📩 caio@joinads.me  
-- 💼 [LinkedIn](https://www.linkedin.com/in/caionorder/)  
-- 📸 [Instagram](https://instagram.com/caio.norder)
-
----
-
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,100:2c5364&height=100&section=footer&text=Vis%C3%A3o%20Estrat%C3%A9gica%20+%20Execu%C3%A7%C3%A3o%20T%C3%A9cnica&fontColor=ffffff&fontSize=20" />
-</p>
+<sub>Nada aqui vem de widget de terceiros. As Cataratas são uma cena 3D projetada em SVG por <a href="scripts/build_assets.py">build_assets.py</a>, e o relevo sai de <a href="scripts/skyline.py">skyline.py</a>, que roda todo dia no GitHub Actions. A tipografia é a Instrument Serif, sob licença OFL.</sub>
