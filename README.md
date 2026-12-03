@@ -1,78 +1,26 @@
-<h1 align="center">Caio Norder</h1>
+<img src="assets/hero.svg" width="100%" alt="Caio Norder, co-founder and CTO at Join Ads. Programmatic media and software engineering. Writing software since 2007, co-founded Join Ads in 2019.">
 
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&duration=3000&pause=1000&color=00F7FF&center=true&vCenter=true&width=600&lines=Co-founder+%26+CTO+na+Join+Ads+Network;Especialista+em+Monetiza%C3%A7%C3%A3o%2C+Performance+e+AI;Lideran%C3%A7a+tecnol%C3%B3gica+com+vis%C3%A3o+de+produto" alt="Typing SVG" />
-</p>
+I'm the co-founder and CTO of [Join Ads](https://joinads.me), a Google-certified ad network that has been monetizing publishers since 2019. I have been building for the web since 2007: first Linux servers and PHP, then product engineering in JavaScript, and since Join Ads the whole programmatic stack, from Google Ad Manager and AdX to header bidding, price floors and the data pipelines behind revenue reporting.
 
-<p align="center">
-  <a href="mailto:caio@joinads.me">
-    <img src="https://img.shields.io/badge/email-caio@joinads.me-red?style=flat-square&logo=gmail&logoColor=white" />
-  </a>
-  <a href="https://joinads.me">
-    <img src="https://img.shields.io/badge/Site-JoinAds.me-0052cc?style=flat-square&logo=googleads&logoColor=white" />
-  </a>
-  <a href="https://www.linkedin.com/in/caionorder/">
-    <img src="https://img.shields.io/badge/LinkedIn-caionorder-0077b5?style=flat-square&logo=linkedin&logoColor=white" />
-  </a>
-  <a href="https://instagram.com/caio.norder">
-    <img src="https://img.shields.io/badge/@caio.norder-Instagram-E4405F?style=flat-square&logo=instagram&logoColor=white" />
-  </a>
-</p>
+Today I lead the engineering of CORE, the Join Ads revenue platform for publishers, and I run a team of AI agents that plans, writes, tests and reviews code with me. Merges and deploys stay a human decision.
 
----
+<img src="assets/track-record.svg" width="100%" alt="Track record, 2007 to 2026. 2007: sysadmin and webmaster. 2012: open source. 2016: product engineering. 2019: co-founded Join Ads as CTO. 2026: CORE and AI agents.">
 
-## 👨‍💼 Sobre mim
+<img src="assets/expertise.svg" width="100%" alt="Programmatic media: Google Ad Manager, AdX, AdSense, Prebid.js, header bidding, price floors, yield optimization, traffic quality, revenue pipelines, Meta Marketing API. Software engineering: Python, FastAPI, Celery, TypeScript, React, PHP, Laravel, WordPress, MongoDB, ClickHouse, MySQL, Redis, Kubernetes, Docker, Cloudflare, AI agents, MCP.">
 
-Sou **Caio Norder**, Co-founder & CTO da [Join Ads Network](https://joinads.me), uma ad network especializada em tecnologia para monetização de grandes publishers.
+<img src="https://raw.githubusercontent.com/caionorder/caionorder/output/skyline.svg" width="100%" alt="3D chart of GitHub contributions over the last 12 months. Each column is one day and the gold column is the best day.">
 
-Com mais de 15 anos de experiência como programador, atuo na liderança de produtos, estratégias de escalabilidade, inovação em mídia programática, inteligência artificial e soluções em cloud.
+### Open source
 
-Trabalho para transformar problemas complexos em produtos simples e eficientes — com foco em **performance, automação e visão de longo prazo**.
+| Project | What it is |
+|---------|------------|
+| [mongoflow](https://github.com/caionorder/mongoflow) | MongoDB ODM for Python with a fluent query builder, async support and optional Redis caching. On PyPI: `pip install mongoflow` |
+| [queue](https://github.com/caionorder/queue) | Queue microservice on Celery, Redis and MySQL: priorities, retries with backoff, a dead letter queue and a FastAPI interface |
+| [kraken](https://github.com/caionorder/kraken) | Command-line image optimizer with progressive JPEG, PNG and WebP output |
+| [jcoin-contract](https://github.com/caionorder/jcoin-contract) | The JOINADS COIN (JCOIN) contract, a BEP-20 token on BNB Smart Chain |
 
----
+### Get in touch
 
-## ⚙️ Stack Principal
+<a href="mailto:caio@joinads.me"><img src="assets/btn-email.svg" height="44" alt="Email me"></a>&nbsp;&nbsp;<a href="https://www.linkedin.com/in/caionorder/"><img src="assets/btn-linkedin.svg" height="44" alt="LinkedIn"></a>&nbsp;&nbsp;<a href="https://joinads.me"><img src="assets/btn-joinads.svg" height="44" alt="joinads.me"></a>
 
-```yaml
-Linguagens:      PHP, Python, JavaScript
-Ads:             AdExchange, AdSense, Prebid.js
-Frameworks:      Laravel, Node.js, FastAPI, React
-Cloud & DevOps:  DigitalOcean, AWS, Docker, Redis, NGINX
-Data & Ads:      MongoDB, MySQL
-AI:              ollama, Llama4, Claude, GPT-4, LangChain
-```
-
----
-
-## 🎯 Objetivo Atual
-
-Liderar o avanço da Join Ads como referência internacional em tecnologia para monetização programática, com foco em performance, insights baseados em IA e soluções de alto impacto.
-
-Também busco contribuir com a comunidade por meio de projetos open source e iniciativas sociais ligadas à inclusão digital.
-
----
-
-## 📊 GitHub Stats
-
-<p align="center">
-  <img width="48%" src="https://github-readme-streak-stats.herokuapp.com/?user=caionorder&theme=github-dark&hide_border=true" />
-</p>
-
-<p align="center">
-  <img width="48%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=caionorder&layout=compact&theme=github_dark&hide_border=true" />
-</p>
-
----
-
-## 📬 Contato
-
-- 🔗 [joinads.me](https://joinads.me)  
-- 📩 caio@joinads.me  
-- 💼 [LinkedIn](https://www.linkedin.com/in/caionorder/)  
-- 📸 [Instagram](https://instagram.com/caio.norder)
-
----
-
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,100:2c5364&height=100&section=footer&text=Vis%C3%A3o%20Estrat%C3%A9gica%20+%20Execu%C3%A7%C3%A3o%20T%C3%A9cnica&fontColor=ffffff&fontSize=20" />
-</p>
+<sub>No third-party widgets here. Every panel is an SVG drawn by the Python scripts in <a href="scripts">scripts/</a>, and the activity chart redraws itself every morning on GitHub Actions. Type is Inter and JetBrains Mono, both under the SIL Open Font License.</sub>
