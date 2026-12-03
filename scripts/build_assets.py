@@ -182,10 +182,10 @@ def track_record():
         f'</linearGradient>'
     )
     css = (
-        ".line{stroke-dasharray:1;stroke-dashoffset:1;animation:draw 2.4s cubic-bezier(.2,.7,.2,1) .2s forwards}"
-        ".area{opacity:0;animation:fade 1.2s ease-out 1.5s forwards}"
-        "@keyframes draw{to{stroke-dashoffset:0}}@keyframes fade{to{opacity:1}}"
-        "@media (prefers-reduced-motion:reduce){.line{stroke-dashoffset:0}.area{opacity:1}}"
+        # resting state is the finished chart, so it still reads where animation does not run
+        ".line{stroke-dasharray:1;animation:draw 2.4s cubic-bezier(.2,.7,.2,1) .2s backwards}"
+        ".area{animation:fade 1.2s ease-out 1.5s backwards}"
+        "@keyframes draw{from{stroke-dashoffset:1}}@keyframes fade{from{opacity:0}}"
     )
     label = (
         "Track record, 2007 to 2026. 2007: sysadmin and webmaster. 2012: open source. 2016: product engineering. "
