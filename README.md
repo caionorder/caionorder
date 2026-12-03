@@ -1,7 +1,7 @@
 <h1 align="center">Caio Norder</h1>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&duration=3000&pause=1000&color=00F7FF&center=true&vCenter=true&width=600&lines=Co-founder+%26+CTO+na+Join+Ads+Network;Especialista+em+Monetiza%C3%A7%C3%A3o%2C+Performance+e+AI;Lideran%C3%A7a+tecnol%C3%B3gica+com+vis%C3%A3o+de+produto" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&duration=3000&pause=1000&color=00F7FF&center=true&vCenter=true&width=640&lines=Co-founder+%26+CTO+na+Join+Ads+Network;Ad+Tech%2C+Meta+Ads+e+Agentes+de+IA+em+produ%C3%A7%C3%A3o;Lideran%C3%A7a+tecnol%C3%B3gica+com+vis%C3%A3o+de+produto" alt="Typing SVG" />
 </p>
 
 <p align="center">
@@ -23,30 +23,53 @@
 
 ## 👨‍💼 Sobre mim
 
-Sou **Caio Norder**, Co-founder & CTO da [Join Ads Network](https://joinads.me), uma ad network especializada em tecnologia para monetização de grandes publishers.
+Sou **Caio Norder**, Co-founder & CTO da [Join Ads Network](https://joinads.me), uma ad network especializada em tecnologia de monetização para grandes publishers, e criador da [NORDER](https://app.norder.dev), plataforma SaaS de automação de Meta Ads.
 
-Com mais de 15 anos de experiência como programador, atuo na liderança de produtos, estratégias de escalabilidade, inovação em mídia programática, inteligência artificial e soluções em cloud.
+Programo há mais de 15 anos. Hoje divido o tempo entre arquitetura, produto e a operação de times de agentes de IA que escrevem, testam e revisam software comigo, a partir de Foz do Iguaçu, no Paraná.
 
-Trabalho para transformar problemas complexos em produtos simples e eficientes — com foco em **performance, automação e visão de longo prazo**.
+Trabalho para transformar problemas complexos em produtos simples e eficientes, com foco em **performance, automação e visão de longo prazo**.
+
+---
+
+## 🚀 No que estou trabalhando
+
+- **Join Ads:** plataforma para publishers com monetização programática (Google Ad Manager, AdX, AdSense, Prebid.js), pipelines de receita e métricas, qualidade de tráfego e ferramentas WordPress para a rede.
+- **NORDER:** SaaS de Meta Ads com automação de campanhas e dashboards financeiros, em Python/FastAPI, MongoDB, Celery e Kubernetes.
+- **Engenharia com agentes de IA:** orquestração multiagente com papéis definidos (planejamento, execução, teste e revisão), em que merge e deploy passam sempre por aprovação humana. Uso Claude Code, Codex, MCP e modelos locais em Apple Silicon.
+- **WordPress + MCP:** plugins que expõem a manutenção de sites como ferramentas para agentes, com a Abilities API e o MCP Adapter.
+
+---
+
+## 🧩 Open source
+
+| Projeto | O que é |
+|---------|---------|
+| [mongoflow](https://github.com/caionorder/mongoflow) | ODM de MongoDB para Python com query builder fluente, suporte async e cache opcional em Redis. Disponível no PyPI: `pip install mongoflow` |
+| [queue](https://github.com/caionorder/queue) | Microserviço de filas com Celery, Redis e MySQL: prioridades, retry com backoff, dead letter queue e API em FastAPI |
+| [kraken](https://github.com/caionorder/kraken) | Otimizador de imagens local por linha de comando, com JPEG progressivo, PNG e WebP |
+| [jcoin-contract](https://github.com/caionorder/jcoin-contract) | Contrato do JOINADS COIN (JCOIN), token BEP-20 na BNB Smart Chain |
 
 ---
 
 ## ⚙️ Stack Principal
 
 ```yaml
-Linguagens:      PHP, Python, JavaScript
-Ads:             AdExchange, AdSense, Prebid.js
-Frameworks:      Laravel, Node.js, FastAPI, React
-Cloud & DevOps:  DigitalOcean, AWS, Docker, Redis, NGINX
-Data & Ads:      MongoDB, MySQL
-AI:              ollama, Llama4, Claude, GPT-4, LangChain
+Linguagens:      Python, TypeScript, PHP, JavaScript
+Backend:         FastAPI, Celery, Laravel, Node.js
+Frontend:        React, WordPress (temas e plugins)
+Dados:           MongoDB, ClickHouse, MySQL, Redis
+Ad Tech:         Google Ad Manager, AdX, AdSense, Prebid.js, Meta Marketing API
+Cloud & DevOps:  Kubernetes, Docker, DigitalOcean, AWS, Cloudflare, NGINX
+AI:              Claude Code, Codex, MCP, agentes multimodelo, LLMs locais (MLX)
 ```
 
 ---
 
-## 🎯 Objetivo Atual
+## 🎯 Foco atual
 
-Liderar o avanço da Join Ads como referência internacional em tecnologia para monetização programática, com foco em performance, insights baseados em IA e soluções de alto impacto.
+Levar a Join Ads a ser referência internacional em tecnologia para monetização programática, com foco em performance, insights baseados em IA e soluções de alto impacto.
+
+Em paralelo, organizo engenharia, marketing e análise financeira em times de agentes autônomos, cada um com papel e responsabilidade definidos.
 
 Também busco contribuir com a comunidade por meio de projetos open source e iniciativas sociais ligadas à inclusão digital.
 
@@ -56,10 +79,6 @@ Também busco contribuir com a comunidade por meio de projetos open source e ini
 
 <p align="center">
   <img width="48%" src="https://github-readme-streak-stats.herokuapp.com/?user=caionorder&theme=github-dark&hide_border=true" />
-</p>
-
-<p align="center">
-  <img width="48%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=caionorder&layout=compact&theme=github_dark&hide_border=true" />
 </p>
 
 ---
